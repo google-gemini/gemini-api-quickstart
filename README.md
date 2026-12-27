@@ -72,3 +72,8 @@ $ flask run
 ```
 
 You should now be able to access the app from your browser at the following URL: [http://localhost:5000](http://localhost:5000)!
+
+## Learn more
+
+- [Gemini API documentation](https://ai.google.dev/gemini-api/docs)
+- [Gemini by Example](https://geminibyexample.com) — Hands-on, annotated Python examples for the `google-genai` SDK.
